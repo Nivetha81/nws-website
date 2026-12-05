@@ -8,7 +8,7 @@ export const brand = {
 export const contact = {
   // TODO: replace with your real details
   email: "nivetha04.nivi@gmail.com",
-  whatsappNumber: "+916383237342", // country code + number, no "+" or spaces
+  whatsappNumber: "916383237342", // country code + number, no "+" or spaces
   whatsappMessage: "Hi Nivetha Web Studio, I would like a website quote.",
   location: "Tamil Nadu, India",
 };
